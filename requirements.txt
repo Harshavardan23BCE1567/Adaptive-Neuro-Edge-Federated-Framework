@@ -1,0 +1,10 @@
+torch>=2.0.0
+torchvision
+cryptography
+numpy
+scipy
+matplotlib
+networkx
+torch-geometric
+braindecode  # For EEG processing
+mne  # EEG library
